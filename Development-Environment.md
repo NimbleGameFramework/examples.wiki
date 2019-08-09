@@ -1,0 +1,13 @@
+In order to properly visualize the examples, you will need to use a HTTP server. This is because the game loading system uses a GET function to load the map, entity, and character data. This means you CAN NOT open the project directly on your browser. A really easy to use server is the node http-server. You will need to have [node](https://nodejs.org) installed ofcourse.
+
+1. Run in the command line: "npm -g install http-server"
+2. Navigate to the project folder on the command line.
+3. Run in the command line: "http-server"
+4. Open your browser (Preferably Chrome, Firefox has shown some server update issues) and open the url provided in the command line (Normally: localhost:8080).
+5. Start modifying the project. You should see changes reflected in the browser on refresh.
+
+To have a better view of the code in the project, you can use any IDE or Text editor with HTML, Javascript, and CSS Highlighting. [Atom](https://atom.io/) is a great open source option, it is highly customizable and has a huge following so you shouldn't have any issues getting it to work. Other editors you could use: [VSCode](https://code.visualstudio.com/), [notepad++](https://notepad-plus-plus.org/), [Sublime](http://www.sublimetext.com/).
+
+You will also need is a spreadsheet tool. This will allow you to quickly view and change the map of each game. OpenOffice is a open source spreadsheet tool you can download on any operating system. Other tools you can use: Microsoft Excel, Google sheets, [LibreOffice](https://www.libreoffice).
+
+Next you will need a painting tool in order to view and change the textures of the games. Since many of these tools can be complicated and full of features it can be a steep learning curve. If you are on windows and are a beginner, Paint is actually a pretty useful tool (Its what I personally use to develop the examples); it's easy to use and available on most computers. Gimp is a open source image manipulation tool that you can use on any operating system. Other tools: [make8bitart](https://make8bitart.com/), [Sprite Character Generator](http://gaurav.munjal.us/Universal-LPC-Spritesheet-Character-Generator/)
