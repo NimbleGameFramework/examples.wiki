@@ -1,0 +1,1 @@
+Like any web page, the web-rpg-framework needs a html file to display its contents. In order for the games elements to be correctly displayed, the HTML must have certain characteristics.
