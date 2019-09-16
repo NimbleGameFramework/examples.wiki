@@ -1,6 +1,6 @@
 Welcome to the web-rpg-framework examples wiki!
 
-Here you can find documentation for the different examples the web-rpg-framework. The demo is available [here](https://web-rpg-framework.github.io/examples/).
+Here you can find documentation of several different games made with the web-rpg-framework. The demo is available [here](https://web-rpg-framework.github.io/examples/).
 
 The web-rpg-framework is a easy to use tool that can help you create web based 2d role playing games. Unlike many frameworks and game engines found online, the web-rpg-framework is written entirely in html, javascript, and css. Even weirder, this engine does not utilize a canvas to draw the elements of the world. Although this does mean it is less efficient then other alternatives, it also means its a highly modifiable, extremely flexible, and broadly portable software. Consequently, when creating a game, you can play it on any operating system with a browser, and it can easily be adapted for mobile devices.
 
